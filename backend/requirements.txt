@@ -14,7 +14,7 @@ aiosqlite==0.22.1
 asyncssh==2.24.2
 motor==3.7.1
 certifi>=2026.11.20
-apscheduler==3.11.3
+apscheduler==3.11.4
 croniter==7.0.0
 docker==7.2.0
 PyYAML==6.0.4
